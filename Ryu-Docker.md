@@ -1,5 +1,12 @@
 # Using RYU SDN via docker
 
+Ryu Framework is The Software-defined networking written in python 3.9
+
+**RYU NOT CURRENTLY MAINTAINED** is the cause you need to use python 3.9;
+
+You may have problem installing python 3.9 on your linux, and Docker is answer;
+
+
 ## How to run
 
 ### use alias

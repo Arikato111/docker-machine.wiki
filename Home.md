@@ -1,3 +1,3 @@
 # Menu
 
-- [Install Docker](Install Docker)
+- [Install Docker](install-docker)

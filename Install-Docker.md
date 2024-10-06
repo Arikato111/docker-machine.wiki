@@ -15,7 +15,7 @@ sudo apt install docker.io docker-compose-v2
 add user to docker group
 
 ```
-sudo usermod -aG docker <username>
+sudo usermod -aG docker $USER
 ```
 
 I recommend you reboot your machine
